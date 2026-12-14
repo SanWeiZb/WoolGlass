@@ -1,0 +1,6 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "woolglass:blocks/lime_glass_wool"
+  }
+}
